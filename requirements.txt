@@ -1,0 +1,5 @@
+tensorflow>=2.13
+numpy>=1.24
+# tflite_to_c.py and its tests are pure Python (no TF) and run in CI.
+# Everything runs on your laptop CPU -- no microcontroller required. The optional
+# firmware/ sketch is only for an ESP32/Arduino if you ever get one.
